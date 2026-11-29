@@ -79,7 +79,7 @@
             "id": 2734482,
             "language": "Python",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-27T15:41:59Z",
+            "last_commit": "2026-11-29T12:55:11Z",
             "open_issues": 295,
             "owner": "cobbler",
             "repo": "cobbler",
@@ -422,11 +422,11 @@
             "id": 237778673,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T16:18:43Z",
+            "last_commit": "2026-11-28T17:06:11Z",
             "open_issues": 77,
             "owner": "kube-vip",
             "repo": "kube-vip",
-            "stars": 3009,
+            "stars": 3010,
             "topics": [
               "bgp",
               "control-plane",
@@ -571,10 +571,10 @@
             "language": "Rust",
             "license": null,
             "last_commit": "2026-11-28T11:19:58Z",
-            "open_issues": 201,
+            "open_issues": 203,
             "owner": "cloud-hypervisor",
             "repo": "cloud-hypervisor",
-            "stars": 6593,
+            "stars": 6597,
             "topics": [
               "cloud-workloads",
               "kvm",
@@ -600,7 +600,7 @@
             "open_issues": 328,
             "owner": "ganeti",
             "repo": "ganeti",
-            "stars": 590,
+            "stars": 589,
             "topics": [
               "haskell",
               "kvm",
@@ -617,7 +617,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:20:45.616Z",
+    "last_updated": "2026-11-29T16:28:01.302Z",
     "original_repository_info": {
       "archived": false,
       "description": "Bare-metal is awesome. Let's share our favourite tools. ",

@@ -25,7 +25,7 @@ Curator: [Alex Ellis](https://www.alexellis.io) - founder of [OpenFaaS](https://
 
 * [LinuxKit](https://github.com/linuxkit/linuxkit) ⭐ 8,673 | 🐛 378 | 🌐 Go | 📅 2026-11-23 - "A toolkit for building secure, portable and lean operating systems for containers" - PXE support, focus on immutable infrastructure.
 * [foreman](https://github.com/theforeman/foreman) ⭐ 3,007 | 🐛 132 | 🌐 Ruby | 📅 2026-11-26 - "From provisioning and configuration to orchestration and monitoring, Foreman integrates with your existing infrastructure to make operations easier"
-* [cobbler](https://github.com/cobbler/cobbler) ⭐ 2,780 | 🐛 295 | 🌐 Python | 📅 2026-11-27 - "Cobbler is a Linux installation server that allows for rapid setup of network installation environments"
+* [cobbler](https://github.com/cobbler/cobbler) ⭐ 2,780 | 🐛 295 | 🌐 Python | 📅 2026-11-29 - "Cobbler is a Linux installation server that allows for rapid setup of network installation environments"
 * [Typhoon](https://github.com/poseidon/typhoon/) ⭐ 2,054 | 🐛 7 | 🌐 HCL | 📅 2026-11-25 - "A minimal and free Kubernetes distribution with Terraform backed by Fedora CoreOS or Flatcar Linux"
 * [pixiecore](https://github.com/danderson/netboot/tree/master/pixiecore) ⭐ 1,612 | 🐛 36 | 🌐 Go | 📅 2026-02-01 "Pixiecore is an tool to manage network booting of machines" by Dave Anderson
 * [iDRAC 6 dockerized](https://github.com/DomiStyle/docker-idrac6) ⭐ 963 | 🐛 42 | 🌐 C | 📅 2026-02-28 "Allows access to the iDRAC 6 console without installing Java or messing with Java Web Start." by DomiStyle
@@ -57,7 +57,7 @@ These projects may be archived but are useful for learning and inspiration.
 Tools often used with bare-metal tooling:
 
 * [Varnish-Cache](https://github.com/varnishcache/varnish-cache) ⚠️ Archived Varnish Cache, the high-performance HTTP accelerator
-* [kube-vip](https://github.com/plunder-app/kube-vip) ⭐ 3,009 | 🐛 77 | 🌐 Go | 📅 2026-11-28 - "Kubernetes Control Plane Virtual IP and Load-Balancer"
+* [kube-vip](https://github.com/plunder-app/kube-vip) ⭐ 3,010 | 🐛 77 | 🌐 Go | 📅 2026-11-28 - "Kubernetes Control Plane Virtual IP and Load-Balancer"
 * [PorterLB](https://github.com/kubesphere/porterlb) ⭐ 1,768 | 🐛 78 | 🌐 Go | 📅 2025-05-26 - "PorterLB is an open-source load balancer implementation designed for bare-metal Kubernetes clusters."
 * [inlets-operator](https://github.com/inlets/inlets-operator) ⭐ 1,438 | 🐛 8 | 🌐 Go | 📅 2026-10-23 - "Public IPs for your private Kubernetes Services using inlets"
 * [inlets](https://github.com/inlets/inlets-pro) ⭐ 574 | 🐛 1 | 🌐 Mustache | 📅 2026-10-20 - "A Cloud Native Tunnel for L4 TCP and L7 HTTPS" (sponsored)
@@ -101,8 +101,8 @@ The Mac Mini M1 and Mac Mini M2 can be installed with [Asahi Linux](https://asah
 
 Orchestration of Virtual Machines (VMs) using KVM.
 
-* [Cloud Hypervisor](https://github.com/cloud-hypervisor/cloud-hypervisor) ⭐ 6,593 | 🐛 201 | 🌐 Rust | 📅 2026-11-28
-* [Ganeti](https://github.com/ganeti/ganeti) ⭐ 590 | 🐛 328 | 🌐 Python | 📅 2026-11-25 - "Open source hyperconverged VM platform that scales from several to thousands of bare metal servers. Originally written for internal use at Google."
+* [Cloud Hypervisor](https://github.com/cloud-hypervisor/cloud-hypervisor) ⭐ 6,597 | 🐛 203 | 🌐 Rust | 📅 2026-11-28
+* [Ganeti](https://github.com/ganeti/ganeti) ⭐ 589 | 🐛 328 | 🌐 Python | 📅 2026-11-25 - "Open source hyperconverged VM platform that scales from several to thousands of bare metal servers. Originally written for internal use at Google."
 * [Firecracker](https://firecracker-microvm.github.io/)
 * [QEMU](https://www.qemu.org/) - QEMU is the traditional hypervisor, which now contains a ["microvm" profile](https://www.qemu.org/docs/master/system/i386/microvm.html)
 * [oVirt](https://www.ovirt.org/) - "oVirt is an open-source distributed virtualization solution, designed to manage your entire enterprise infrastructure. oVirt uses the trusted KVM hypervisor and is built upon several other community projects, including libvirt, Gluster, PatternFly, and Ansible."
@@ -113,7 +113,7 @@ Orchestration of Virtual Machines (VMs) using KVM.
 
 * [OpenEBS](https://openebs.io/) - "Open Source Container Attached Storage, simplifies running Stateful Applications on Kubernetes.
 * [Rook](https://rook.io/) - "Open-Source, Cloud-Native Storage Orchestrator for Kubernetes"
-* [SeaweedFS](https://github.com/seaweedfs/seaweedfs) ⭐ 36,304 | 🐛 695 | 🌐 Go | 📅 2026-11-28 - Apache 2.0 - "SeaweedFS is a fast distributed storage system for blobs, objects, files, and data lake, for billions of files"
+* [SeaweedFS](https://github.com/seaweedfs/seaweedfs) ⭐ 36,313 | 🐛 695 | 🌐 Go | 📅 2026-11-29 - Apache 2.0 - "SeaweedFS is a fast distributed storage system for blobs, objects, files, and data lake, for billions of files"
 * [Minio](https://min.io/) - AGPLv3 and commercial license for Object Storage.
 
 ## Appendix
@@ -133,4 +133,4 @@ Then paste the output back into the document.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
